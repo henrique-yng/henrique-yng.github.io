@@ -60,7 +60,7 @@
       p = p * p * (3 - 2 * p); // suaviza o começo e o fim
       nav.style.setProperty("--p", p.toFixed(3));
       nav.classList.toggle("is-escura", p > 0.5);
-      if (simbolo && !semMovimento) simbolo.style.setProperty("--giro", (y * 0.18).toFixed(1) + "deg");
+      if (simbolo && !semMovimento) simbolo.style.setProperty("--giro", (Math.sin(y / 140) * 7).toFixed(2) + "deg"); // a lâmpada balança ao rolar
       if (!semMovimento) {
         var vh = window.innerHeight;
         trilhos.forEach(function (tr) {
@@ -162,6 +162,8 @@
       if (fotos.length > 1) fotos.forEach(function () { barra.appendChild(el("i")); });
       caixa.appendChild(barra);
       caixa.appendChild(el("span", { class: "card__ver", text: "Ver projeto →", "aria-hidden": "true" }));
+      // logo animado (SVG com animação em CSS) por cima da capa
+      if (p.cardAnimado) caixa.appendChild(el("img", { class: "card__animado", src: BASE + p.slug + "/" + p.cardAnimado, alt: "", "aria-hidden": "true", decoding: "async" }));
 
       var imgs = fotos.map(function (f, i) {
         var im = el("img", { alt: i === 0 ? p.nome : "", decoding: "async", loading: idx < 2 ? "eager" : "lazy",
@@ -280,7 +282,10 @@
       el("div", { class: "p-tags revela" }, p.tags.map(function (t) { return el("span", { text: t }); }))
     ]));
 
-    if (p.carrossel) {
+    if (p.case) {
+      ordemLightbox = [];
+      alvo.appendChild(montarCase(p.case));
+    } else if (p.carrossel) {
       ordemLightbox = p.imagens.slice();
       alvo.appendChild(montarCarrossel(p.imagens));
     } else {
@@ -289,6 +294,44 @@
       ]);
       capaFig.addEventListener("click", function () { abrirLightbox(0); });
       alvo.appendChild(capaFig);
+    }
+
+    /* Case (Covil): seções exportadas do Figma, em sequência e sem espaço entre elas,
+       como no Behance. A capa recebe o logo animado por cima, na posição do Figma;
+       a faixa de letterings é um vídeo em loop. */
+    function montarCase(c) {
+      var cp = c.capa;
+      var base = BASE + p.slug + "/";
+      function srcset(lista) { return lista.split(",").map(function (s) { return base + s.trim(); }).join(", "); }
+      var capaImg = el("img", { class: "case__bloco", src: base + cp.src, alt: p.nome + " — capa", decoding: "async",
+        width: cp.w, height: cp.h, sizes: "(max-width: 1400px) 100vw, 1400px" });
+      if (cp.srcset) capaImg.srcset = srcset(cp.srcset);
+      var capa = el("div", { class: "case__capa", style: "aspect-ratio:" + cp.w + "/" + cp.h }, [
+        capaImg,
+        el("img", { class: "case__logo", src: base + cp.logo, alt: p.nome + " — logo animado",
+          style: "left:" + cp.logoPos.left + ";top:" + cp.logoPos.top + ";width:" + cp.logoPos.width })
+      ]);
+      var caixa = el("section", { class: "case revela", "aria-label": "Case " + p.nome }, [capa]);
+      (c.blocos || []).forEach(function (b) {
+        if (b.tipo === "video") {
+          var v = el("video", { class: "case__bloco", src: base + b.src, poster: base + b.poster, muted: "", loop: "",
+            playsinline: "", preload: "metadata", width: b.w, height: b.h, "aria-hidden": "true",
+            style: "aspect-ratio:" + b.w + "/" + b.h });
+          v.muted = true;
+          // só toca enquanto aparece na tela (economiza bateria e processamento)
+          if ("IntersectionObserver" in window) {
+            new IntersectionObserver(function (e) { if (e[0].isIntersecting) v.play().catch(function () {}); else v.pause(); },
+              { rootMargin: "200px 0px" }).observe(v);
+          } else { v.autoplay = true; }
+          caixa.appendChild(v);
+        } else {
+          var im = el("img", { class: "case__bloco", src: base + b.src, alt: b.alt || "", loading: "lazy", decoding: "async",
+            width: b.w, height: b.h, style: "aspect-ratio:" + b.w + "/" + b.h });
+          if (b.srcset) { im.sizes = "(max-width: 1400px) 100vw, 1400px"; im.srcset = srcset(b.srcset); }
+          caixa.appendChild(im);
+        }
+      });
+      return caixa;
     }
 
     /* Carrossel (Social Media): dois posts grandes + miniatura do próximo.

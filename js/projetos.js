@@ -41,7 +41,7 @@ window.PROJETOS = [
     "secoes": [
       {
         "titulo": "Formação de Facilitadores de Grupos Reflexivos com Homens",
-                "imagens": [
+        "imagens": [
           {
             "src": "full/formacao-01-banner-e-cracha.webp",
             "thumb": "thumb/formacao-01-banner-e-cracha.webp",
@@ -54,7 +54,7 @@ window.PROJETOS = [
       },
       {
         "titulo": "Seminário Agora Tem Especialistas — Caminhoneira e Caminhoneiro",
-                "imagens": [
+        "imagens": [
           {
             "src": "full/seminario-01-banner-caminhao.webp",
             "thumb": "thumb/seminario-01-banner-caminhao.webp",
@@ -83,7 +83,7 @@ window.PROJETOS = [
       },
       {
         "titulo": "Ciclo Nacional — Saúde da Pessoa Idosa",
-                "imagens": [
+        "imagens": [
           {
             "src": "full/idoso-01-cartaz.webp",
             "thumb": "thumb/idoso-01-cartaz.webp",
@@ -105,83 +105,149 @@ window.PROJETOS = [
     ]
   },
   {
-    "slug": "estudio-climax",
-    "nome": "Estúdio Clímax",
-    "titulo": "Estúdio Clímax",
-    "cliente": "Estúdio Clímax",
+    "slug": "covil-company",
+    "nome": "Covil Company",
+    "titulo": "Covil Company",
+    "cliente": "Projeto pessoal",
     "linha": "Identidade visual · Projeto pessoal",
     "tags": [
       "Identidade Visual",
-      "Branding"
+      "Direção de Arte",
+      "Aplicações"
     ],
     "filtros": [
       "Identidade visual"
     ],
-    "descricao": "O estúdio Clímax é um estúdio fictício de design, que atua na criação de conteúdo, branding e identidade visual. A identidade visual da marca é baseada na estética steampunk, um subgênero da ficção científica que brinca com os conceitos de passado, futuro, ciência e tecnologia. Esses elementos traduzem bem o conceito da marca, que remete ao funcionamento eficaz e à criatividade.",
+    "descricao": "Covil Company é uma marca de streetwear independente feita pra quem vive a rua: graffiti, pixação, skate, hip-hop. O nome vem do lugar oculto onde se escondem os seres estranhos. A identidade pega esse estigma e vira do avesso: ser esquisito não é defeito, é o ingresso. O Covil é um clube de gente que cria. Identidade visual, direção de arte e aplicações por Yang.",
+    "case": {
+      "capa": {
+        "src": "secoes/01-abertura@1400.webp",
+        "srcset": "secoes/01-abertura@1400.webp 1400w, secoes/01-abertura@2100.webp 2100w",
+        "w": 1400,
+        "h": 827,
+        "logo": "logo-animado.svg",
+        "logoPos": {
+          "left": "23.43%",
+          "top": "6.288%",
+          "width": "53.1%"
+        }
+      },
+      "blocos": [
+        {
+          "tipo": "img",
+          "src": "secoes/02-conceito@1400.webp",
+          "srcset": "secoes/02-conceito@1400.webp 1400w, secoes/02-conceito@2100.webp 2100w",
+          "w": 1400,
+          "h": 760
+        },
+        {
+          "tipo": "video",
+          "src": "faixa-letterings.mp4",
+          "poster": "secoes/03-faixa@1400.webp",
+          "w": 1400,
+          "h": 200
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/04-simbolo@1400.webp",
+          "srcset": "secoes/04-simbolo@1400.webp 1400w, secoes/04-simbolo@2100.webp 2100w",
+          "w": 1400,
+          "h": 1826
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/05-tipografia@1400.webp",
+          "srcset": "secoes/05-tipografia@1400.webp 1400w, secoes/05-tipografia@2100.webp 2100w",
+          "w": 1400,
+          "h": 569
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/06-paleta@1400.webp",
+          "srcset": "secoes/06-paleta@1400.webp 1400w, secoes/06-paleta@2100.webp 2100w",
+          "w": 1400,
+          "h": 1087
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/07-universo@1400.webp",
+          "srcset": "secoes/07-universo@1400.webp 1400w, secoes/07-universo@2100.webp 2100w",
+          "w": 1400,
+          "h": 1427
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/08-pontos-de-contato@1400.webp",
+          "srcset": "secoes/08-pontos-de-contato@1400.webp 1400w, secoes/08-pontos-de-contato@2100.webp 2100w",
+          "w": 1400,
+          "h": 1464
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/09-letterings@1400.webp",
+          "srcset": "secoes/09-letterings@1400.webp 1400w, secoes/09-letterings@2100.webp 2100w",
+          "w": 1400,
+          "h": 800
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/10-vestuario@1400.webp",
+          "srcset": "secoes/10-vestuario@1400.webp 1400w, secoes/10-vestuario@2100.webp 2100w",
+          "w": 1400,
+          "h": 918
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/11-fotografia@1400.webp",
+          "srcset": "secoes/11-fotografia@1400.webp 1400w, secoes/11-fotografia@2100.webp 2100w",
+          "w": 1400,
+          "h": 800
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/12-social@1400.webp",
+          "srcset": "secoes/12-social@1400.webp 1400w, secoes/12-social@2100.webp 2100w",
+          "w": 1400,
+          "h": 867
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/13-storm-drain@1400.webp",
+          "srcset": "secoes/13-storm-drain@1400.webp 1400w, secoes/13-storm-drain@2100.webp 2100w",
+          "w": 1400,
+          "h": 800
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/14-the-den@1400.webp",
+          "srcset": "secoes/14-the-den@1400.webp 1400w, secoes/14-the-den@2100.webp 2100w",
+          "w": 1400,
+          "h": 893
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/15-club@1400.webp",
+          "srcset": "secoes/15-club@1400.webp 1400w, secoes/15-club@2100.webp 2100w",
+          "w": 1400,
+          "h": 942
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/16-fechamento@1400.webp",
+          "srcset": "secoes/16-fechamento@1400.webp 1400w, secoes/16-fechamento@2100.webp 2100w",
+          "w": 1400,
+          "h": 828
+        }
+      ]
+    },
     "imagens": [
       {
-        "src": "full/01-logo-climax-branco.webp",
-        "thumb": "thumb/01-logo-climax-branco.webp",
-        "legenda": "Logotipo Clímax",
-        "w": 2560,
-        "h": 1763,
+        "src": "secoes/01-abertura@1400.webp",
+        "thumb": "secoes/01-abertura@1400.webp",
+        "legenda": "Covil Company",
+        "w": 1400,
+        "h": 827,
         "papel": "capa"
-      },
-      {
-        "src": "full/02-logo-e-paleta.webp",
-        "thumb": "thumb/02-logo-e-paleta.webp",
-        "legenda": "Logotipo e paleta de cores",
-        "w": 2560,
-        "h": 910,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/03-composicao-do-icone.webp",
-        "thumb": "thumb/03-composicao-do-icone.webp",
-        "legenda": "Composição do ícone",
-        "w": 2560,
-        "h": 1107,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/04-moletom-e-mousepads.webp",
-        "thumb": "thumb/04-moletom-e-mousepads.webp",
-        "legenda": "Moletons e mousepads",
-        "w": 2560,
-        "h": 631,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/05-variacoes-do-logo.webp",
-        "thumb": "thumb/05-variacoes-do-logo.webp",
-        "legenda": "Variações do logotipo",
-        "w": 2560,
-        "h": 658,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/06-icones-instagram.webp",
-        "thumb": "thumb/06-icones-instagram.webp",
-        "legenda": "Ícones de destaques do Instagram",
-        "w": 2560,
-        "h": 1374,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/07-cartao-caderno-cartaz.webp",
-        "thumb": "thumb/07-cartao-caderno-cartaz.webp",
-        "legenda": "Cartão de visita, caderno e cartaz",
-        "w": 2560,
-        "h": 1300,
-        "papel": "galeria"
-      },
-      {
-        "src": "full/08-cartaz-e-papelaria.webp",
-        "thumb": "thumb/08-cartaz-e-papelaria.webp",
-        "legenda": "Cartaz e papelaria",
-        "w": 2560,
-        "h": 1261,
-        "papel": "galeria"
       }
     ]
   },
@@ -392,6 +458,87 @@ window.PROJETOS = [
         "legenda": "Live Free — ilustração",
         "w": 2000,
         "h": 2500,
+        "papel": "galeria"
+      }
+    ]
+  },
+  {
+    "slug": "estudio-climax",
+    "nome": "Estúdio Clímax",
+    "titulo": "Estúdio Clímax",
+    "cliente": "Estúdio Clímax",
+    "linha": "Identidade visual · Projeto pessoal",
+    "tags": [
+      "Identidade Visual",
+      "Branding"
+    ],
+    "filtros": [
+      "Identidade visual"
+    ],
+    "descricao": "O estúdio Clímax é um estúdio fictício de design, que atua na criação de conteúdo, branding e identidade visual. A identidade visual da marca é baseada na estética steampunk, um subgênero da ficção científica que brinca com os conceitos de passado, futuro, ciência e tecnologia. Esses elementos traduzem bem o conceito da marca, que remete ao funcionamento eficaz e à criatividade.",
+    "imagens": [
+      {
+        "src": "full/01-logo-climax-branco.webp",
+        "thumb": "thumb/01-logo-climax-branco.webp",
+        "legenda": "Logotipo Clímax",
+        "w": 2560,
+        "h": 1763,
+        "papel": "capa"
+      },
+      {
+        "src": "full/02-logo-e-paleta.webp",
+        "thumb": "thumb/02-logo-e-paleta.webp",
+        "legenda": "Logotipo e paleta de cores",
+        "w": 2560,
+        "h": 910,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/03-composicao-do-icone.webp",
+        "thumb": "thumb/03-composicao-do-icone.webp",
+        "legenda": "Composição do ícone",
+        "w": 2560,
+        "h": 1107,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/04-moletom-e-mousepads.webp",
+        "thumb": "thumb/04-moletom-e-mousepads.webp",
+        "legenda": "Moletons e mousepads",
+        "w": 2560,
+        "h": 631,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/05-variacoes-do-logo.webp",
+        "thumb": "thumb/05-variacoes-do-logo.webp",
+        "legenda": "Variações do logotipo",
+        "w": 2560,
+        "h": 658,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/06-icones-instagram.webp",
+        "thumb": "thumb/06-icones-instagram.webp",
+        "legenda": "Ícones de destaques do Instagram",
+        "w": 2560,
+        "h": 1374,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/07-cartao-caderno-cartaz.webp",
+        "thumb": "thumb/07-cartao-caderno-cartaz.webp",
+        "legenda": "Cartão de visita, caderno e cartaz",
+        "w": 2560,
+        "h": 1300,
+        "papel": "galeria"
+      },
+      {
+        "src": "full/08-cartaz-e-papelaria.webp",
+        "thumb": "thumb/08-cartaz-e-papelaria.webp",
+        "legenda": "Cartaz e papelaria",
+        "w": 2560,
+        "h": 1261,
         "papel": "galeria"
       }
     ]

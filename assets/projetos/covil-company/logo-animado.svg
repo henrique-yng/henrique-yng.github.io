@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="780 360 2180 1560" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Covil Company</title>
+  <style>
+#lid, #lid-borda { transform-box: view-box; transform-origin: 0 0; transform: translate(1974.5px, 932.9px) rotate(21.51deg) scale(1, 1); }
+#under, #under-borda { transform-box: view-box; transform-origin: 0 0; transform: translate(0px, 68px); }
+#eyes { transform-box: view-box; transform-origin: 0 0; transform: translateY(0px); }
+.palpebra { transform-box: view-box; transform-origin: 0 0; transform: translateY(-8px); }
+
+#lid, #lid-borda { animation: lid 8s infinite both; }
+#under, #under-borda { animation: under 8s infinite both; }
+#eyes { animation: eyes 8s infinite both; }
+.palpebra { animation: blink 8s infinite both; }
+@keyframes lid {
+  0%,6% { transform: translate(1844.6px, 1387.7px) rotate(0deg) scale(0.997, 1.3335); }
+  8% { transform: translate(1844.6px, 1352px) rotate(-1.5deg) scale(0.997, 1.3335); }
+  10% { transform: translate(1844.6px, 1387.7px) rotate(0deg) scale(0.997, 1.3335); }
+  12% { transform: translate(1844.6px, 1330px) rotate(1.8deg) scale(0.997, 1.3335); }
+  14% { transform: translate(1844.6px, 1387.7px) rotate(0deg) scale(0.997, 1.3335); animation-timing-function: cubic-bezier(.2,.8,.3,1); }
+  21% { transform: translate(1925px, 840px) rotate(13deg) scale(1.0, 1.06); animation-timing-function: cubic-bezier(.5,0,.6,1); }
+  25% { transform: translate(1980px, 950px) rotate(24deg) scale(1.02, 0.94); }
+  28% { transform: translate(1973px, 925px) rotate(20.5deg) scale(1, 1.02); }
+  31% { transform: translate(1974.5px, 932.9px) rotate(21.51deg) scale(1, 1); }
+  80% { transform: translate(1974.5px, 932.9px) rotate(21.51deg) scale(1, 1); animation-timing-function: cubic-bezier(.3,0,.6,1); }
+  84% { transform: translate(1940px, 860px) rotate(16deg) scale(1.01, 1.05); animation-timing-function: cubic-bezier(.6,0,.9,.6); }
+  89% { transform: translate(1844.6px, 1387.7px) rotate(0deg) scale(0.997, 1.3335); }
+  91% { transform: translate(1844.6px, 1360px) rotate(-1deg) scale(0.997, 1.3335); }
+  93%,100% { transform: translate(1844.6px, 1387.7px) rotate(0deg) scale(0.997, 1.3335); }
+}
+@keyframes under {
+  0%,14% { transform: translate(0px, 0px); }
+  25% { transform: translate(0px, 68px); }
+  82% { transform: translate(0px, 68px); }
+  89%,100% { transform: translate(0px, 0px); }
+}
+@keyframes eyes {
+  0%,31% { transform: translateY(620px); animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  37% { transform: translateY(-28px); }
+  40% { transform: translateY(0px); }
+  71% { transform: translateY(0px); animation-timing-function: cubic-bezier(.5,0,.9,.5); }
+  73% { transform: translateY(-20px); animation-timing-function: cubic-bezier(.5,0,.9,.5); }
+  79%,100% { transform: translateY(620px); }
+}
+@keyframes blink {
+  0%, 100% { transform: translateY(-8px); }
+  48.250% { transform: translateY(-8px); animation-timing-function: cubic-bezier(.55,0,1,.6); }
+  49.312% { transform: translateY(235px); }
+  50.125% { transform: translateY(235px); animation-timing-function: cubic-bezier(.2,.6,.35,1); }
+  52.375% { transform: translateY(-8px); }
+  62.250% { transform: translateY(-8px); animation-timing-function: cubic-bezier(.55,0,1,.6); }
+  63.313% { transform: translateY(235px); }
+  64.125% { transform: translateY(235px); animation-timing-function: cubic-bezier(.2,.6,.35,1); }
+  66.375% { transform: translateY(-8px); }
+  66.250% { transform: translateY(-8px); animation-timing-function: cubic-bezier(.55,0,1,.6); }
+  67.312% { transform: translateY(235px); }
+  68.125% { transform: translateY(235px); animation-timing-function: cubic-bezier(.2,.6,.35,1); }
+  70.375% { transform: translateY(-8px); }
+}
+  </style>
+  <defs>
+    <clipPath id="buraco-clip"><ellipse cx="1844.6" cy="1387.7" rx="970.5" ry="435.4"/></clipPath>
+  </defs>
+  <!-- borda branca: apague o grupo #borda pra versao sem contorno -->
+  <g id="borda" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="62" stroke-linejoin="round">
+    <ellipse cx="1844.6" cy="1387.7" rx="970.5" ry="435.4"/>
+    <g id="lid-borda">
+      <ellipse id="under-borda" cx="0" cy="0" rx="980.7" ry="333.5"/>
+      <ellipse cx="0" cy="0" rx="980.7" ry="333.5"/>
+    </g>
+  </g>
+  <ellipse id="buraco" cx="1844.6" cy="1387.7" rx="970.5" ry="435.4" fill="#000000"/>
+  <g clip-path="url(#buraco-clip)">
+    <g id="eyes" fill="#FAEE87">
+      <g id="olho-esq">
+        <clipPath id="clip-olho-esq" transform="translate(1248.0 1229.9) rotate(42.46)"><rect class="palpebra" x="-120" y="0" width="598" height="700"/></clipPath>
+        <path d="M1342.4 1559.0 C1291.9 1553.7 1252.6 1526.7 1224.1 1477.8 C1200.2 1436.7 1192.7 1388.5 1202.5 1338.4 C1209.2 1303.9 1224.1 1267.0 1243.7 1236.7 L1248.0 1229.9 L1251.4 1232.7 C1253.2 1234.2 1278.2 1257.1 1306.8 1283.4 L1358.8 1331.3 L1353.7 1337.2 C1339.5 1353.2 1333.4 1370.5 1334.3 1391.5 C1335.8 1425.3 1358.2 1452.5 1391.4 1461.0 C1401.5 1463.5 1419.4 1463.7 1428.9 1461.4 C1442.6 1458.0 1458.0 1449.1 1466.9 1439.5 L1471.2 1434.8 L1474.9 1438.2 C1476.9 1440.1 1484.3 1446.9 1491.3 1453.5 C1506.0 1467.0 1505.4 1465.1 1498.9 1478.9 C1490.1 1497.7 1474.1 1516.7 1456.2 1529.4 C1425.2 1551.4 1380.6 1563.0 1342.4 1559.0 Z" clip-path="url(#clip-olho-esq)"/>
+      </g>
+      <g id="olho-dir">
+        <clipPath id="clip-olho-dir" transform="translate(1573.2 1504.5) rotate(-14.05)"><rect class="palpebra" x="-120" y="0" width="676" height="700"/></clipPath>
+        <path d="M1758.0 1661.4 C1743.9 1659.7 1720.9 1654.1 1707.5 1649.0 C1643.1 1624.7 1594.6 1574.7 1576.0 1513.5 L1573.2 1504.5 L1621.4 1492.4 L1669.5 1480.4 L1673.6 1488.9 C1685.7 1514.2 1708.2 1532.4 1735.6 1539.2 C1748.6 1542.3 1767.0 1542.2 1780.1 1538.7 C1812.4 1530.2 1836.8 1506.1 1846.2 1473.3 C1848.1 1466.8 1848.5 1463.0 1848.5 1450.7 L1848.5 1435.9 L1852.0 1435.0 C1853.9 1434.5 1886.5 1426.4 1924.5 1417.0 C1962.5 1407.6 1994.2 1399.7 1995.1 1399.5 C1998.4 1398.4 2003.7 1426.2 2004.7 1449.0 C2006.6 1496.2 1990.1 1544.5 1959.2 1582.3 C1951.9 1591.1 1935.8 1607.1 1927.0 1614.1 C1894.6 1640.0 1852.1 1657.3 1809.8 1661.9 C1796.8 1663.4 1772.1 1663.1 1758.0 1661.4 Z" clip-path="url(#clip-olho-dir)"/>
+      </g>
+    </g>
+  </g>
+  <g id="lid">
+    <ellipse id="under" cx="0" cy="0" rx="980.7" ry="333.5" fill="#000000"/>
+    <ellipse id="tampa" cx="0" cy="0" rx="973.7" ry="326.5" fill="#FFFFFF" stroke="#000000" stroke-width="14"/>
+    <ellipse id="aro" cx="5.3" cy="-25.7" rx="838.2" ry="257.6" fill="none" stroke="#000000" stroke-width="14"/>
+  </g>
+</svg>

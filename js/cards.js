@@ -7,6 +7,13 @@ window.CARDS = {
    "alt": "AtivaSUS"
   }
  ],
+ "covil-company": [
+  {
+   "1x": "card/01@1x.webp",
+   "2x": "card/01@2x.webp",
+   "alt": "Covil Company"
+  }
+ ],
  "estudio-climax": [
   {
    "1x": "card/01@1x.webp",
