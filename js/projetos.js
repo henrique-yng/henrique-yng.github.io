@@ -121,129 +121,129 @@ window.PROJETOS = [
     "descricao": "Covil Company é uma marca de streetwear independente feita pra quem vive a rua: graffiti, pixação, skate, hip-hop. O nome vem do lugar oculto onde se escondem os seres estranhos. A identidade pega esse estigma e vira do avesso: ser esquisito não é defeito, é o ingresso. O Covil é um clube de gente que cria. Identidade visual, direção de arte e aplicações por Yang.",
     "case": {
       "capa": {
-        "src": "secoes/01-abertura@1400.webp",
-        "srcset": "secoes/01-abertura@1400.webp 1400w, secoes/01-abertura@2100.webp 2100w",
+        "src": "secoes/01@1400.webp",
+        "srcset": "secoes/01@1400.webp 1400w, secoes/01@2100.webp 2100w",
         "w": 1400,
         "h": 827,
         "logo": "logo-animado.svg",
         "logoPos": {
-          "left": "23.43%",
-          "top": "6.288%",
-          "width": "53.1%"
+          "left": "23.822%",
+          "top": "12.118%",
+          "width": "52.374%"
         }
       },
       "blocos": [
         {
           "tipo": "img",
-          "src": "secoes/02-conceito@1400.webp",
-          "srcset": "secoes/02-conceito@1400.webp 1400w, secoes/02-conceito@2100.webp 2100w",
+          "src": "secoes/02@1400.webp",
+          "srcset": "secoes/02@1400.webp 1400w, secoes/02@2100.webp 2100w",
           "w": 1400,
-          "h": 760
+          "h": 1845
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/03@1400.webp",
+          "srcset": "secoes/03@1400.webp 1400w, secoes/03@2100.webp 2100w",
+          "w": 1400,
+          "h": 740
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/04@1400.webp",
+          "srcset": "secoes/04@1400.webp 1400w, secoes/04@2100.webp 2100w",
+          "w": 1400,
+          "h": 1944
+        },
+        {
+          "tipo": "img",
+          "src": "secoes/05@1400.webp",
+          "srcset": "secoes/05@1400.webp 1400w, secoes/05@2100.webp 2100w",
+          "w": 1400,
+          "h": 1169
         },
         {
           "tipo": "video",
           "src": "faixa-letterings.mp4",
-          "poster": "secoes/03-faixa@1400.webp",
+          "poster": "secoes/faixa-poster.webp",
           "w": 1400,
           "h": 200
         },
         {
           "tipo": "img",
-          "src": "secoes/04-simbolo@1400.webp",
-          "srcset": "secoes/04-simbolo@1400.webp 1400w, secoes/04-simbolo@2100.webp 2100w",
+          "src": "secoes/07@1400.webp",
+          "srcset": "secoes/07@1400.webp 1400w, secoes/07@2100.webp 2100w",
           "w": 1400,
-          "h": 1826
+          "h": 709
         },
         {
           "tipo": "img",
-          "src": "secoes/05-tipografia@1400.webp",
-          "srcset": "secoes/05-tipografia@1400.webp 1400w, secoes/05-tipografia@2100.webp 2100w",
+          "src": "secoes/08@1400.webp",
+          "srcset": "secoes/08@1400.webp 1400w, secoes/08@2100.webp 2100w",
           "w": 1400,
-          "h": 569
+          "h": 1552
         },
         {
           "tipo": "img",
-          "src": "secoes/06-paleta@1400.webp",
-          "srcset": "secoes/06-paleta@1400.webp 1400w, secoes/06-paleta@2100.webp 2100w",
+          "src": "secoes/09@1400.webp",
+          "srcset": "secoes/09@1400.webp 1400w, secoes/09@2100.webp 2100w",
           "w": 1400,
-          "h": 1087
+          "h": 1430
         },
         {
           "tipo": "img",
-          "src": "secoes/07-universo@1400.webp",
-          "srcset": "secoes/07-universo@1400.webp 1400w, secoes/07-universo@2100.webp 2100w",
-          "w": 1400,
-          "h": 1427
-        },
-        {
-          "tipo": "img",
-          "src": "secoes/08-pontos-de-contato@1400.webp",
-          "srcset": "secoes/08-pontos-de-contato@1400.webp 1400w, secoes/08-pontos-de-contato@2100.webp 2100w",
-          "w": 1400,
-          "h": 1464
-        },
-        {
-          "tipo": "img",
-          "src": "secoes/09-letterings@1400.webp",
-          "srcset": "secoes/09-letterings@1400.webp 1400w, secoes/09-letterings@2100.webp 2100w",
-          "w": 1400,
-          "h": 800
-        },
-        {
-          "tipo": "img",
-          "src": "secoes/10-vestuario@1400.webp",
-          "srcset": "secoes/10-vestuario@1400.webp 1400w, secoes/10-vestuario@2100.webp 2100w",
+          "src": "secoes/10@1400.webp",
+          "srcset": "secoes/10@1400.webp 1400w, secoes/10@2100.webp 2100w",
           "w": 1400,
           "h": 918
         },
         {
           "tipo": "img",
-          "src": "secoes/11-fotografia@1400.webp",
-          "srcset": "secoes/11-fotografia@1400.webp 1400w, secoes/11-fotografia@2100.webp 2100w",
+          "src": "secoes/11@1400.webp",
+          "srcset": "secoes/11@1400.webp 1400w, secoes/11@2100.webp 2100w",
           "w": 1400,
-          "h": 800
+          "h": 984
         },
         {
           "tipo": "img",
-          "src": "secoes/12-social@1400.webp",
-          "srcset": "secoes/12-social@1400.webp 1400w, secoes/12-social@2100.webp 2100w",
+          "src": "secoes/12@1400.webp",
+          "srcset": "secoes/12@1400.webp 1400w, secoes/12@2100.webp 2100w",
           "w": 1400,
-          "h": 867
+          "h": 582
         },
         {
           "tipo": "img",
-          "src": "secoes/13-storm-drain@1400.webp",
-          "srcset": "secoes/13-storm-drain@1400.webp 1400w, secoes/13-storm-drain@2100.webp 2100w",
+          "src": "secoes/13@1400.webp",
+          "srcset": "secoes/13@1400.webp 1400w, secoes/13@2100.webp 2100w",
           "w": 1400,
-          "h": 800
+          "h": 1014
         },
         {
           "tipo": "img",
-          "src": "secoes/14-the-den@1400.webp",
-          "srcset": "secoes/14-the-den@1400.webp 1400w, secoes/14-the-den@2100.webp 2100w",
+          "src": "secoes/14@1400.webp",
+          "srcset": "secoes/14@1400.webp 1400w, secoes/14@2100.webp 2100w",
           "w": 1400,
-          "h": 893
+          "h": 694
         },
         {
           "tipo": "img",
-          "src": "secoes/15-club@1400.webp",
-          "srcset": "secoes/15-club@1400.webp 1400w, secoes/15-club@2100.webp 2100w",
+          "src": "secoes/15@1400.webp",
+          "srcset": "secoes/15@1400.webp 1400w, secoes/15@2100.webp 2100w",
           "w": 1400,
-          "h": 942
+          "h": 696
         },
         {
           "tipo": "img",
-          "src": "secoes/16-fechamento@1400.webp",
-          "srcset": "secoes/16-fechamento@1400.webp 1400w, secoes/16-fechamento@2100.webp 2100w",
+          "src": "secoes/16@1400.webp",
+          "srcset": "secoes/16@1400.webp 1400w, secoes/16@2100.webp 2100w",
           "w": 1400,
-          "h": 828
+          "h": 1463
         }
       ]
     },
     "imagens": [
       {
-        "src": "secoes/01-abertura@1400.webp",
-        "thumb": "secoes/01-abertura@1400.webp",
+        "src": "secoes/01@1400.webp",
+        "thumb": "secoes/01@1400.webp",
         "legenda": "Covil Company",
         "w": 1400,
         "h": 827,
